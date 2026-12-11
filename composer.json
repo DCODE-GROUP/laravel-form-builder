@@ -48,6 +48,6 @@
     "require-dev": {
         "larastan/larastan": "*",
         "laravel/pint": "^1.0",
-        "orchestra/testbench": "^9.0"
+        "orchestra/testbench": "^11.3"
     }
 }
